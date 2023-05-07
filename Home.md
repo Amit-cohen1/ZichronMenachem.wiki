@@ -1,8 +1,8 @@
-<h1 align="center">Welcome to ZichronMenachem 👋</h1>
+<h1 align="center">Welcome to ZichronMenachem </h1>
 <p>
 </p>
 
->  Manage the medical details for the Medical staff of the organization. Zichron Menachem is a non-profit organzition that help kids and their families to go through the hard fight with cancer.
+>  The website purpose is to Manage the medical details for the Medical staff of the organization. Zichron Menachem is a non-profit organzition that help kids and their families to go through the hard fight with cancer.
 
 ## Author
 
