@@ -1,26 +1,34 @@
-Project Overview
+# Project Overview
+
 The Zichron Menahem non-profit organization helps children with cancer and their families. As part of their services, they provide medical care and manage medical information for the children. The goal of this project is to build a web application that will allow the organization to manage all medical information for the children they serve.
 
 The web application will have three different types of users: admin, medical staff, and parents. The admin user will manage all users' permissions, the medical staff will be able to upload documents and add input to the children's profiles, and parents will be able to sign on documents and view data on their child.
 
-Features
-User authentication: Users will need to create an account and log in to access the web application.
-User roles: The web application will have three different types of users: admin, medical staff, and parents.
-Admin dashboard: The admin user will have access to a dashboard where they can manage users' permissions.
-Medical staff dashboard: The medical staff will have access to a dashboard where they can upload documents and add input to the children's profiles.
-Parent dashboard: Parents will have access to a dashboard where they can view data on their child and sign documents.
-Document management: The medical staff will be able to upload and manage documents related to each child's medical information.
-Child profile management: The medical staff will be able to manage each child's profile, including adding input and updating information.
-Document signing: Parents will be able to sign documents related to their child's medical care.
-Technology Stack
-Front-end: React, Redux, Material-UI
-Back-end: Node.js, Express.js
-Database: MongoDB
-Deployment
+# Features
+
+- User authentication: Users will need to create an account and log in to access the web application.
+- User roles: The web application will have three different types of users: admin, medical staff, and parents.
+- Admin dashboard: The admin user will have access to a dashboard where they can manage users' permissions.
+- Medical staff dashboard: The medical staff will have access to a dashboard where they can upload documents and add input to the children's profiles.
+- Parent dashboard: Parents will have access to a dashboard where they can view data on their child and sign documents.
+- Document management: The medical staff will be able to upload and manage documents related to each child's medical information.
+- Child profile management: The medical staff will be able to manage each child's profile, including adding input and updating information.
+- Document signing: Parents will be able to sign documents related to their child's medical care.
+
+# Technology Stack
+
+- Front-end: React, Redux, Material-UI
+- Back-end: Node.js, Express.js
+- Database: MongoDB
+
+# Deployment
+
 The web application will be deployed on Heroku.
 
-Conclusion
+# Conclusion
+
 This web application will help Zichron Menahem manage all medical information for the children they serve. The user authentication and role-based access control features will ensure that only authorized users can access sensitive medical information. The document management and child profile management features will make it easy for the medical staff to manage each child's medical information. The document signing feature will make it easy for parents to sign documents related to their child's medical care.
+
 ## Author
 
 👤 **Amit Cohen, Hananel Sabag, Daniel Politi and Yuval Ballas.**
