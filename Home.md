@@ -17,13 +17,13 @@ The web application will have three different types of users: admin, medical sta
 
 # Technology Stack
 
-- Front-end: React, Redux, Material-UI
-- Back-end: Node.js, Express.js
-- Database: MongoDB
+- Front-end: React, BootStrap.
+- Back-end: Firebase
+- Database: FireStore
 
 # Deployment
 
-The web application will be deployed on Heroku.
+The web application will be deployed on FireBase.
 
 # Conclusion
 
