@@ -73,12 +73,3 @@ The main objectives of testing the Zichron Menachem project are:
 - Define contingency plans to mitigate or address the identified risks.
 - Regularly review and update the risk assessment throughout the testing lifecycle.
 
-## 9. Sign-Off and Approval
-- Define the criteria for test completion and sign-off.
-- Obtain necessary approvals from project stakeholders for the completion of testing phases.
-- Document the final test results, including any outstanding defects and identified limitations.
-
-## 10. Test Summary and Lessons Learned
-- Prepare a test summary report outlining the test activities performed, including the test coverage, test results, and any identified limitations.
-- Conduct a lessons learned session to gather feedback from the testing team and stakeholders.
-- Document key takeaways and recommendations for future testing efforts.
